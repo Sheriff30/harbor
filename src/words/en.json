@@ -1,0 +1,168 @@
+{
+  "site": {
+    "name": "Harbor",
+    "description": "The lifeboat station at the end of the quay. It runs on gifts, and this is where they come in.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "gifts": "My gifts"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "amount": "An amount between $2 and $10,000.",
+    "tooMany": "That’s a lot of gifts in one hour. Try again in a little while."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "appeals": "Appeals",
+    "launches": "The log",
+    "gifts": "My gifts"
+  },
+  "home": {
+    "title": "They go out when everyone else comes in",
+    "text": "{launches} launches this past month, and {people} people home for dinner. Nobody was sent a bill. It all runs on gifts.",
+    "go": "Help them launch",
+    "appeals": "What the tide is lifting",
+    "flags": "Say it in flags",
+    "flagsText": "Ships have spelled things out like this since 1857. Every gift hoists a name, so try yours.",
+    "flagsName": "Your name",
+    "flagsStart": "Hello",
+    "log": "From the log",
+    "logAll": "All of it"
+  },
+  "tide": {
+    "about": "The lifeboat in the harbour, with the tide at {share}",
+    "of": "{raised} of {goal}"
+  },
+  "appeal": {
+    "buys": "What it pays for",
+    "who": "Who has hoisted a name"
+  },
+  "give": {
+    "title": "Give",
+    "amount": "How much?",
+    "other": "Another amount",
+    "every": "How often?",
+    "once": "Once",
+    "month": "Every month",
+    "eachMonth": "every month",
+    "name": "A name to hoist",
+    "nameHint": "Yours, or somebody’s who loved the sea. Leave it empty to stay unknown.",
+    "message": "A word for the crew",
+    "go": "Give {amount}",
+    "goMonthly": "Give {amount} a month",
+    "sample": "A sample station: no card is asked for and no money is taken."
+  },
+  "launches": {
+    "title": "The log",
+    "text": "Every time the doors opened this past month, as the crew wrote it down.",
+    "chart": "{count} launches across the hours of the day, {nights} of them at night",
+    "caption": "{nights} of {count} were in the dark. The wider the bar, the longer they were out.",
+    "home": "nobody aboard | one person home | {count} people home",
+    "out": "back at once | out for a minute | out for {count} minutes",
+    "force": "force {force}"
+  },
+  "gifts": {
+    "empty": "No gifts yet",
+    "emptyText": "When you give, the receipt lives here, and so does anything you give every month.",
+    "see": "See the appeals",
+    "demo": "See a regular giver’s page",
+    "monthly": "monthly"
+  },
+  "promise": {
+    "title": "Every month",
+    "monthly": "{amount} a month",
+    "next": "Next on {date}",
+    "paused": "Paused. Nothing is taken.",
+    "pause": "Pause",
+    "resume": "Start again",
+    "change": "Change",
+    "changeTitle": "Change the amount",
+    "amount": "Dollars a month",
+    "stop": "Stop",
+    "stopTitle": "Stop this gift?",
+    "stopText": "What you’ve given stays given, and the receipts stay here.",
+    "stopYes": "Stop it",
+    "done": {
+      "on": "Done. Thank you.",
+      "paused": "Paused.",
+      "over": "Stopped. Thank you for all of it."
+    }
+  },
+  "receipt": {
+    "title": "Receipt",
+    "thanks": "Thank you. {amount} is in the water.",
+    "text": "Harbor is a sample charity. This is what a receipt for the tax office would look like.",
+    "for": "For",
+    "from": "From",
+    "date": "On",
+    "how": "How often",
+    "number": "Receipt number",
+    "nobody": "Somebody kind",
+    "print": "Print it",
+    "all": "All my gifts"
+  },
+  "footer": {
+    "last": "If you see someone in trouble at sea, call the coastguard first.",
+    "sample": "A sample station: the boats, the crew and the seal are invented."
+  }
+}

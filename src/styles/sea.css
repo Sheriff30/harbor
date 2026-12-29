@@ -1,0 +1,97 @@
+.sea {
+  background: #1746b0;
+  color: #fff;
+}
+
+.on-sea > a,
+.on-sea > button,
+.on-sea > div > a,
+.on-sea > div > button {
+  color: inherit;
+  background: transparent;
+  border-color: rgb(255 255 255 / 0.6);
+}
+
+.on-sea > a:hover,
+.on-sea > button:hover,
+.on-sea > div > a:hover,
+.on-sea > div > button:hover {
+  background: rgb(255 255 255 / 0.16);
+}
+
+.water {
+  transition: transform 1.2s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wave {
+    animation: wave 7s linear infinite;
+  }
+
+  .wave-slow {
+    animation: wave 12s linear infinite reverse;
+  }
+
+  .bob {
+    animation: bob 4.5s ease-in-out infinite alternate;
+    transform-box: fill-box;
+    transform-origin: 50% 90%;
+  }
+
+  .flag {
+    animation: flap 2.6s ease-in-out infinite alternate;
+    animation-delay: calc(var(--n) * -0.37s);
+    transform-origin: 0 0;
+  }
+
+  /* A new hoist goes up one flag after another. */
+  .hoisting .flag-slot {
+    animation: hoist 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+    animation-delay: calc(var(--n) * 90ms);
+  }
+}
+
+@keyframes wave {
+  to {
+    transform: translateX(-200px);
+  }
+}
+
+@keyframes bob {
+  from {
+    transform: translateY(-3px) rotate(-2.5deg);
+  }
+
+  to {
+    transform: translateY(4px) rotate(2.5deg);
+  }
+}
+
+@keyframes flap {
+  from {
+    transform: skewY(-3deg) scaleX(0.97);
+  }
+
+  to {
+    transform: skewY(4deg);
+  }
+}
+
+@keyframes hoist {
+  from {
+    transform: translateY(5rem);
+    opacity: 0;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .receipt {
+    print-color-adjust: exact;
+  }
+}
