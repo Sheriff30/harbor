@@ -2,7 +2,7 @@
 
 A lifeboat station that runs on gifts: its appeals, its log, and what you gave.
 
-**Live:** https://LIVE
+**Live:** https://harbor-beta-peach.vercel.app
 
 ## What it does
 
